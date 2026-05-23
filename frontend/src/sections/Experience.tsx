@@ -15,7 +15,7 @@ export default function ExperienceSection() {
         />
 
         <div className="mt-16 space-y-6">
-          {experience.map((item, index) => (
+          {experience.map((item: any, index: number) => (
             <Card key={index}>
               <div className="flex flex-col gap-2">
 
@@ -37,7 +37,7 @@ export default function ExperienceSection() {
                   </p>
 
                   <ul className="mt-2 space-y-1 text-sm text-zinc-400 list-disc pl-5">
-                    {item.responsibilities.map((r, i) => (
+                    {item.responsibilities.map((r: any, i: number) => (
                       <li key={i}>{r}</li>
                     ))}
                   </ul>

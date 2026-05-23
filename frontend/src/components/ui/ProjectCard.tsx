@@ -145,7 +145,7 @@ export default function ProjectCard({ project }: Props) {
               </p>
 
               <ul className="mt-3 list-disc pl-5 text-zinc-300">
-                {data.technicalInsights?.map((item, i) => (
+                {data.technicalInsights?.map((item: any, i: number) => (
                   <li key={i}>{item}</li>
                 ))}
               </ul>
@@ -156,7 +156,7 @@ export default function ProjectCard({ project }: Props) {
                     Responsibilities:
                   </p>
                   <ul className="list-disc pl-5 text-zinc-300">
-                    {data.developerResponsibilities.map((item, i) => (
+                    {data.developerResponsibilities.map((item: any, i: number) => (
                       <li key={i}>{item}</li>
                     ))}
                   </ul>
