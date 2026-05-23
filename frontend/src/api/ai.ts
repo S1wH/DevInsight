@@ -22,10 +22,7 @@ interface AiApiResponse {
 export async function getAiExplanation(
   data: AiRequest
 ): Promise<AiExplanation> {
-  const requestUrl =
-    `http://${import.meta.env.VITE_BACKEND_HOST}` +
-    `:${import.meta.env.VITE_BACKEND_PORT}` +
-    `/api/ai/explain`
+  const requestUrl =`${import.meta.env.VITE_BACKEND_URL}/api/ai/explain`
 
   try {
     const response = await axios.post<AiApiResponse>(

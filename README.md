@@ -2,7 +2,7 @@
 
 ### 1. Клонирование репозитория
 ```bash
-git clone https://github.com/username/project-name.git
+git clone https://github.com/S1wH/DevInsight.git
 cd project-name
 ```
 ### 2.1. Установка зависимостей (frontend)
@@ -14,8 +14,7 @@ npm install
 ### 2.2. Настройка окружения (frontend)
 Создать файл .env
 ```
-VITE_BACKEND_HOST=localhost
-VITE_BACKEND_PORT=8000
+VITE_BACKEND_URL="http://localhost:8000"
 ```
 
 ### 2.3. Запуск проекта (frontend)

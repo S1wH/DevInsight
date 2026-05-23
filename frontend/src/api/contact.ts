@@ -7,10 +7,7 @@ interface ContactResponse {
 }
 
 export async function sendContactForm(data: ContactFormData) {
-  const requestUrl = 
-    `http://${import.meta.env.VITE_BACKEND_HOST}` +
-    `:${import.meta.env.VITE_BACKEND_PORT}` +
-    `/api/contact`
+  const requestUrl = `${import.meta.env.VITE_BACKEND_URL}/api/contact`
   try {
     const response = await axios.post<ContactResponse>(
       requestUrl,
